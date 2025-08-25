@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Employee Management System</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="main-container">
+    <header class="header">
+      <h1 class="title">Employee Management System</h1>
+    </header>
+
+    <section class="form-section">
+        <form id="employeeForm" class="form">
+            <input type="text" id="name" class="form__input" placeholder="Full Name" required />
+          
+            <select id="position" class="form__input" required>
+              <option value="" disabled selected>Select Position</option>
+              <option value="Manager">Manager</option>
+              <option value="Developer">Developer</option>
+              <option value="Designer">Designer</option>
+              <option value="QA Engineer">QA Engineer</option>
+              <option value="HR">HR</option>
+            </select>
+          
+            <select id="salary" class="form__input" required>
+              <option value="" disabled selected>Select Salary</option>
+              <option value="40000">$40,000</option>
+              <option value="50000">$50,000</option>
+              <option value="60000">$60,000</option>
+              <option value="70000">$70,000</option>
+              <option value="80000">$80,000</option>
+              <option value="90000">$90,000</option>
+            </select>
+          
+            <button type="submit" class="form__button">Add Employee</button>
+          </form>
+          
+    </section>
+
+    <section class="table-section">
+      <h2 class="subtitle">Employee List</h2>
+      <div class="table-container">
+        <table class="employee-table" id="employeeTable">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Position</th>
+              <th>Salary</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Employee rows go here -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="./javascript.js"></script>
+</body>
+</html>
